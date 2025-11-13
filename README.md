@@ -34,7 +34,9 @@ b. **Configure Environment Variables:**
    ```env
    GOOGLE_CLOUD_PROJECT="your-gcp-project-id"
    ```
+ After setting your project ID, load the environment variables by running:
 
+`source .env`
 c. **Install dependencies and run checks:**
 
    The `make install` command will create a virtual environment and install all the necessary dependencies. The `make check` command will run linting and static analysis to ensure the code is clean.
