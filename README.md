@@ -86,7 +86,7 @@ b. **Run the evaluation:**
    This command runs the evaluation script (`evaluate_agent.py`). The script uses the `evaluation_dataset.json` file to test the agent's ability to optimize queries and provides a summary of the results.
 
 
-## Improve your agent's evaluation results
+### 4. Improve your agent's evaluation results
 
 Congrats! You have successfully built and evaluated a BigQuery agent using the Agent Development Kit (ADK). 
 
